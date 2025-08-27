@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emberz Technologies - Web Development, Digital Marketing & More</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-color: #111827;
+            background-image: radial-gradient(circle at 30% 70%, rgba(255, 99, 71, 0.1), transparent 50%),
+                              radial-gradient(circle at 80% 20%, rgba(251, 146, 60, 0.1), transparent 50%);
+        }
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .cta-button {
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center">
+                <img src="images/long_Logo.png" alt="Emberz Technologies Logo" class="h-14"> <!-- Adjust h-10 (height) as needed -->
+            </a>
+           <div class="hidden md:flex space-x-8 items-center absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2">
+                <a href="#services" class="text-gray-600 hover:text-orange-500 transition duration-300">Services</a>
+                <a href="#about" class="text-gray-600 hover:text-orange-500 transition duration-300">About</a>
+                <a href="#contact" class="text-gray-600 hover:text-orange-500 transition duration-300">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-800">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#services" class="block py-2 text-gray-600 hover:text-orange-500">Services</a>
+            <a href="#about" class="block py-2 text-gray-600 hover:text-orange-500">About</a>
+            <a href="#contact" class="block py-2 text-gray-600 hover:text-orange-500">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white py-20 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Igniting Your Digital Presence</h1>
+                <p class="text-lg md:text-xl text-orange-300 italic mb-8">"Emberz to be impress"</p>
+                <p class="max-w-3xl mx-auto text-gray-300 mb-10">
+                    We are a passionate team of innovators dedicated to crafting exceptional digital experiences. From stunning websites to powerful marketing strategies, we help your business shine.
+                </p>
+                <a href="#services" class="bg-orange-500 text-white py-3 px-8 rounded-full text-lg font-semibold hover:bg-orange-600 transition duration-300 cta-button">Explore Our Services</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Our Services</h2>
+                    <p class="text-gray-600 mt-2">We offer a comprehensive suite of digital solutions.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    <!-- Service Cards -->
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="monitor-smartphone"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Web & Mobile Apps</h3>
+                        <p class="text-gray-600">Custom web and mobile application development to bring your ideas to life.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="megaphone"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Digital Marketing</h3>
+                        <p class="text-gray-600">Strategic digital marketing to boost your online visibility and engagement.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="palette"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Graphic Designing</h3>
+                        <p class="text-gray-600">Creative graphic design for logos, branding, and marketing materials.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="file-text"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">CV Making</h3>
+                        <p class="text-gray-600">Professional CV and resume writing services to help you stand out.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">College Projects</h3>
+                        <p class="text-gray-600">Expert assistance and development for academic and college projects.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="search"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">SEO Optimization</h3>
+                        <p class="text-gray-600">Improve your search engine rankings and drive organic traffic.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Email Marketing</h3>
+                        <p class="text-gray-600">Engaging email campaigns to nurture leads and retain customers.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="lightbulb"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Brand Strategy</h3>
+                        <p class="text-gray-600">Developing a strong brand identity that resonates with your audience.</p>
+                    </div>
+                     <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="pen-tool"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Content Creation</h3>
+                        <p class="text-gray-600">High-quality content that tells your story and engages your audience.</p>
+                    </div>
+                    <div class="service-card bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-200">
+                        <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                            <i data-lucide="thumbs-up"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Social Media Ads</h3>
+                        <p class="text-gray-600">Targeted ad campaigns on social media to reach your ideal customers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="lg:flex lg:items-center">
+                    <div class="lg:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Why Choose Emberz?</h2>
+                        <p class="text-gray-600 mb-6">At Emberz Technologies, we're more than just a service provider; we're your dedicated partner in digital growth. Our mission is to combine creativity, technology, and strategy to deliver results that don't just meet expectations, but exceed them. We believe in building long-lasting relationships based on trust and mutual success.</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="text-orange-500 mt-1 mr-3"><i data-lucide="check-circle-2"></i></div>
+                                <div><span class="font-semibold">Client-Centric Approach:</span> Your vision is our priority. We listen, adapt, and deliver solutions tailored to your unique needs.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-orange-500 mt-1 mr-3"><i data-lucide="check-circle-2"></i></div>
+                                <div><span class="font-semibold">Innovation at Heart:</span> We stay ahead of the curve, utilizing the latest technologies and trends to give you a competitive edge.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-orange-500 mt-1 mr-3"><i data-lucide="check-circle-2"></i></div>
+                                <div><span class="font-semibold">Results-Driven:</span> Our focus is on delivering measurable results that contribute to your bottom line.</div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 mt-10 lg:mt-0 flex justify-center" style="height: 22rem;">
+                        <img src="images/Logo.jpeg" alt="Emberz Technologies Team" class="rounded-lg shadow-2xl" onerror="this.onerror=null;this.src='https://placehold.co/500x400/1F2937/FFFFFF?text=Image+Not+Found';">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Get In Touch</h2>
+                    <p class="text-gray-600 mt-2">Ready to start your project? We'd love to hear from you.</p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-gray-50 p-8 md:p-12 rounded-xl shadow-lg border border-gray-200">
+                    <div class="flex flex-col md:flex-row justify-around items-center text-center md:text-left space-y-8 md:space-y-0">
+                        <div class="flex flex-col items-center md:items-start">
+                            <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-1">Phone</h3>
+                            <a href="tel:8590820651" class="text-gray-600 hover:text-orange-500 transition duration-300">8590820651</a>
+                        </div>
+                        <div class="flex flex-col items-center md:items-start">
+                            <div class="bg-orange-100 text-orange-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-1">Email</h3>
+                            <a href="mailto:emberztechnologies@gmail.com" class="text-gray-600 hover:text-orange-500 transition duration-300">emberztechnologies@gmail.com</a>
+                        </div>
+                        <div class="flex flex-col items-center md:items-start">
+                             <div class="bg-green-100 text-green-500 rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                                <i data-lucide="message-circle"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-1">WhatsApp</h3>
+                            <a href="https://wa.me/918590820651" target="_blank" class="text-gray-600 hover:text-green-500 transition duration-300">Chat with us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-2xl font-bold mb-2">
+                <span class="text-orange-500">Emberz</span> Technologies
+            </p>
+            <p class="text-gray-400 mb-6">"Emberz to be impress"</p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://wa.me/918590820651" target="_blank" class="text-gray-400 hover:text-green-400 transition duration-300">
+                    <!-- WhatsApp Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"/></svg>
+                </a>
+                <!-- Instagram Icon -->
+                <a href="https://www.instagram.com/emberztechnologies?igsh=MTR3MXlrajdpMDNnaA==" target="_blank" class="text-gray-400 hover:text-pink-400 transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+            </div>
+            <p class="text-gray-500">&copy; 2025 Emberz Technologies. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
